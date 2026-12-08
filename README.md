@@ -2,7 +2,7 @@
 
 An interactive multipage Streamlit dashboard analysing car sales data from 2022–2023.
 
-**Live app:** _add your Streamlit Cloud link here once deployed_
+**Live app: https://car-sales-dashboard-hbk5x6p587ff2t5ayhnijd.streamlit.app/
 
 ## What it shows
 
